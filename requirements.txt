@@ -1,0 +1,12 @@
+#essentials
+levenshtein==0.25.1
+prompt_toolkit>=3.0.0
+setuptools>=80.9.0
+
+#tests
+pytest>=7.0.0
+pytest-benchmark>=4.0.0
+
+#web-component
+flask>=3.1.2
+flask_cors>=6.0.1

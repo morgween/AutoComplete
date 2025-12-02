@@ -1,0 +1,26 @@
+{
+  "name": "sentence-autocomplete-react",
+  "version": "1.0.0",
+  "description": "React component for intelligent sentence autocomplete",
+  "main": "SentenceAutocomplete.jsx",
+  "scripts": {
+    "start-api": "python api_server.py --data ../Data",
+    "demo": "open example.html"
+  },
+  "keywords": [
+    "react",
+    "autocomplete",
+    "sentence",
+    "completion",
+    "search",
+    "suggestions"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
+    "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
